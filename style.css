@@ -166,18 +166,18 @@ nav.scrolled .menu-toggle {
 .hero {
   position: relative;
   height: 100vh;
-  min-height: 620px;
+  min-height: 560px;
   display: flex;
   flex-direction: column;
-  justify-content: flex-end; /* Spinge il bottone verso il basso per non coprire la scritta nell'immagine */
+  justify-content: flex-end; 
   align-items: center;
   text-align: center;
-  padding: 0 24px 80px; /* Spazio dal bordo inferiore */
+  padding: 0 24px 50px; 
   background-image: linear-gradient(
-      rgba(58, 35, 32, 0.15),
-      rgba(58, 35, 32, 0.35)
+      rgba(58, 35, 32, 0.1),
+      rgba(58, 35, 32, 0.25)
     ),
-    url('Inizio.jpg'); /* Assicurati che il file sia nella stessa cartella con questo nome esatto */
+    url('Inizio.jpg');
   background-size: cover;
   background-position: center;
   color: var(--arancione-chiaro);
@@ -616,5 +616,17 @@ footer {
 
   section {
     padding: 76px 6%;
+  }
+}
+
+/* Adattamento specifico per smartphone */
+@media (max-width: 768px) {
+  .hero {
+    background-size: contain; /* Mostra tutta l'immagine senza tagliarla */
+    background-repeat: no-repeat;
+    background-position: center 50%; /* La posiziona perfettamente al centro verticalmente */
+    background-color: var(--arancione-chiaro); /* Colore di sfondo di riempimento se lo schermo è più largo */
+    height: 75vh; /* Ridimensiona l'altezza proporzionalmente su mobile */
+    min-height: 480px;
   }
 }
